@@ -8,6 +8,4 @@ We determine the sharp constant in the dyadic square-function inequality for 2 â
 
 This is a preliminary version. We plan to post a revised version on arXiv.
 
-### Acknowledgment from Natanael Alpay
-
-I used ChatGPT, a large language model, to help develop and simplify parts of the proofs, check calculations, and improve the exposition.
+### Acknowledgment. The authors acknowledge the use of AI tools in this project.
